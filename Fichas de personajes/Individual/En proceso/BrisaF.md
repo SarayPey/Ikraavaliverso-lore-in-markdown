@@ -1,7 +1,7 @@
-***[Nombre] [Apellido]***  
+***Brisa Fowler***  
 
-**Nombre completo o apodos:** [] [] [] (**Apodos:** []).  
-**Edad:** [] años (DD/MES/AAAA).  
+**Nombre completo o apodos:** Brisa Fowler [] (**Apodos:** []).  
+**Edad:** 31 años (DD/MES/AAAA).  
 **Habilidad de nacimiento:** X (**Okimantis:** Lealtad, X. **Serfanías:** X. **Gamkinas:** X. **Habilidad rama aprendidas:** X).  
 **Especie:** X.  
 **Altura:** 199cm.  

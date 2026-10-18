@@ -455,7 +455,7 @@
 **Especie:** Mochibria.  
 **Altura:** 170cm.  
 **Peso:** 63.6kg.  
-**Piel:** Bronceada.  
+**Piel:** Bronceada.  	
 **Ojos:** Rojos.  
 **Cabello:** Marrón.  
 **Detalles relevantes:** Tiene un arete en una de sus orejas.  

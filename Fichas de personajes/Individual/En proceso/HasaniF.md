@@ -1,7 +1,7 @@
-***[Nombre] [Apellido]***  
+***Hasani Acoarzya***  
 
-**Nombre completo o apodos:** [] [] [] (**Apodos:** []).  
-**Edad:** [] años (DD/MES/AAAA).  
+**Nombre completo o apodos:** Hasani Qimm Acoarzya [] (**Apodos:** []).  
+**Edad:** 20 años (DD/MES/AAAA).  
 **Habilidad de nacimiento:** X (**Okimantis:** Lealtad, X. **Serfanías:** X. **Gamkinas:** X. **Habilidad rama aprendidas:** X).  
 **Especie:** X.  
 **Altura:** 199cm.  

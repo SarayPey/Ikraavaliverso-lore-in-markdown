@@ -20,6 +20,6 @@
 |12|Gravedad|🟥|Ácido|🟥|
 |13|Alma|🟨|Oscuridad|🟥|
 |14|Tecnología|🟥|Radiación|🟥|
-|15|Prisma|🟥|Vacío|🟥|
+|15|Prisma|🟨|Vacío|🟥|
 |16|Piedra|🟥|Ilusión|🟩|
 |17|Frecuencia|🟥|Miedo|🟥|

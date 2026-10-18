@@ -10,6 +10,10 @@ Aquellos que poseen una de estas habilidades pueden controlar lo que pasa a su a
 
 - En **Mochu**, cuando una persona cambia su destino, se produce un desbalance karmático en su vida, que puede ser para bien o para mal dependiendo de la persona.  
 
+## Ejemplos de desbalance
+
+
+
 # Portadores
 
 ## Mochu
@@ -18,3 +22,6 @@ Aquellos que poseen una de estas habilidades pueden controlar lo que pasa a su a
 |-|-|-|
 |Salva Alyster|Dorian Alyster|3020-Presente|
 |Kiyoshi (RIP)|Wyatt Rivera (RIP)|2???-2???|
+
+## Seikatsu
+

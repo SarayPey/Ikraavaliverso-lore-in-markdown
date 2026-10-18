@@ -5,7 +5,7 @@
 |Akiko Rosales|Sylier|Elesterlio|Naturaleza|Ayame|
 |Keith []|Sylier|Visterlio|Trampa|Drianek|
 |Darya Collins|Sylier|Elesterlio|Agua|Irvette|
-|Renato []|Sylier|Visterlio|Fantasmal|[]|
+|Renato []|Sylier|Visterlio|Fantasmal|Xpectrio|
 |Andrés Johnson|Sylier|Elesterlio|Fuego|Mishan|
 |Natasha []|Sylier|Visterlio|Explosión|Saykalen|
 |Alejandro Rivera|Sylier|Elesterlio|Luz|Elián|
@@ -23,8 +23,8 @@
 |Personaje|Rol|Bando|Sylier|Motivo|Identidad|Tiempo de uso|
 |-|-|-|-|-|-|-|
 |[]|Sylier|Elesterlio|Tormenta|[Crossover con Nao cuando salga](https://www.youtube.com/@elmundodeNao) - Necesidad de apoyo|[]|???|
+|[]|Mensajero|Elesterlio|Prisma|Mensajera desparecida|[]|45 días|
 |[]|Sylier|Elesterlio|Alma|Otros purificadores fuera de juego|[]|???|
-|[]|Mensajero|Elesterlio|???|Mensajera desparecida|[]|45 días|
 
 ***
 
