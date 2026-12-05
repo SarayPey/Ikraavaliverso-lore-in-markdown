@@ -37,7 +37,7 @@ Christian
 15 años, Chef de la cabaña, anish de Alec, orejas y cola de gato, es un chef profesional, no conoce a sus padres biológicos y fue adoptado por una pareja de abuelos amorosos, perfeccionista.  
 
 Violeta  
-20 años, Diseñadora de modas, pareja de Alec, cuishiga de Emma, argentina que llegó a Mochu, tiene supervelocidad, soborna al grupo (Diana es inmune a sus sobornos), cariñosa, alegre, hiperactiva.  
+20 años, Diseñadora de modas, pareja de Alec, cuishiga de Emma, argentina que llegó a Moushei, tiene supervelocidad, soborna al grupo (Diana es inmune a sus sobornos), cariñosa, alegre, hiperactiva.  
 
 Emma  
 16 años, Cantante mágica, anish de Violeta, orejas y cola de gato, cantante de la banda de rock Magistic, puede usar telequinesis al cantar aunque está aprendiendo a controlarlo, alegre, simpática.  

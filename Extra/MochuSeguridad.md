@@ -1,4 +1,4 @@
-# SENLÍN
+# Seinikza
 
 ## ZONA DE INVESTIGACIÓN
 
@@ -92,7 +92,7 @@ Equipo:
 Líder: [] [].  
 Equipo:  
 - Faolan Norton ♂️
-- Leroux [] ♂️
+- Leroux Gyndhal ♂️
 - [] [] 
 - [] [] 
 
@@ -100,9 +100,9 @@ Equipo:
 
 ## INTERNACIONAL
 
-- Sloane [] ♀️ (Ñore)
-- Bahari [] ♂️ (Ñore)
-- Tuyen [] ♂️ (Ñore)
+- Sloane [] ♀️ (Nyorei)
+- Bahari [] ♂️ (Nyorei)
+- Tuyen [] ♂️ (Nyorei)
 - Evander [] ♂️ (Shinrin)
 
 ### NINJAS (Yìshù)
@@ -110,14 +110,14 @@ Equipo:
 - Keanu [] ♂️
 - Ichieri [] ♀️
 
-### GUERREROS (Volcanash)
+### GUERREROS (Vulkhanaxh)
 - Faye [] ♀️ (investigadora)
 - Karma [] ♀️
 - Taliyah [] ♀️
 - Nuriya [] ♂️
 - Elysia Valfyre ♀️
 
-### CAZADORES (Kerashitsu)
+### CAZADORES (Kerashytsu)
 - Takeo Daniels ♂️
 - Zephyr [] ♂️
 - Silas [] ♂️

@@ -156,7 +156,7 @@
 
 70. A Thiago le gustan los murciélagos, sabe bastantes datos sobre murciélagos.
 
-71. Érika tiene un tatuaje de ojos en el brazo, lo que lo hace más interesante es que parpadea en la oscuridad, incluso brilla cuando está cerca de alguien de la galaxia de Shénmì.
+71. Érika tiene un tatuaje de ojos en el brazo, lo que lo hace más interesante es que parpadea en la oscuridad, incluso brilla cuando está cerca de alguien de la galaxia de Ikraavali.
 
 72. Ricardo tiene un setup gamer envidiable, tiene una silla gamer, una PC buenísima para juegos y un mouse con luces.
 
@@ -174,7 +174,7 @@
 
 77. Por cierto, Julián es el mayor de sus primos.
 
-78. Hablando del Shénmìverso y sus conexiones, mi versión de la Tierra también tendría universos alternativos, lo que aumenta las posibilidades de encontrar algo interesante ahí (Se me ocurrió porque cuando me puse a escuchar "Your Idol" de la película *K-Pop demon hunters* se me ocurrió una idea de AU dónde Julián tiene su arco de villano/venganza).
+78. Hablando del Ikraavaliverso y sus conexiones, mi versión de la Tierra también tendría universos alternativos, lo que aumenta las posibilidades de encontrar algo interesante ahí (Se me ocurrió porque cuando me puse a escuchar "Your Idol" de la película *K-Pop demon hunters* se me ocurrió una idea de AU dónde Julián tiene su arco de villano/venganza).
 
 79. Así como todo el tercero A (sí, hasta Susana) pueden trabajar juntos para sabotear al tercero B, ambos terceros pueden trabajar juntos para hacer un cambio que conviene a ambos O para sabotear a algún profesor que vean que sea malo irremediable. Ninguno de los dos cursos ha saboteado a Cecilia porque en ambos cursos entra como "profe mala posiblemente remediable" con etiqueta especial "(Investiguen si hay traumas porfa)".
 
@@ -188,7 +188,7 @@
 
 84. Valentina se compró una moto con su propio dinero, Eirene la llama "Motito rebelde de la independencia" y a veces le pinta con sus plumones acrílicos de calidad (luego le toca lavarlo por órdenes de Valentina y de sus padres. Un momento de buena crianza).
 
-85. Hablando de Valentina, ella tuvo una amiga online de Arabia Saudí cuando tenía la edad de Eirene, pero desde que salió de cuarto medio no supo más de ella (para los que recuerdan *Shénmì: acción, drama, trauma, magia, memes y más traumas por doquier*, dicha amiga online era nada más y nada menos que Rajiya Al-Hashim).
+85. Hablando de Valentina, ella tuvo una amiga online de Arabia Saudí cuando tenía la edad de Eirene, pero desde que salió de cuarto medio no supo más de ella (para los que recuerdan *Ikraavali: acción, drama, trauma, magia, memes y más traumas por doquier*, dicha amiga online era nada más y nada menos que Rajiya Al-Hashim).
 
 86. Ya que nos pusimos a hablar de hermanos, Rubén es bastante ordenado, pero también tiene bastante energía, además de que tiene muchas ideas en su cabeza, así que Érika y sus padres tienen que mantenerlo entretenido y fomentar su creatividad para que él mismo pueda hacer su propia diversión.
 
@@ -222,7 +222,7 @@
 
 99. Originalmente, Érika iba a ser Aurora Érika Yaretzi, pero a su padre se le olvidó el orden y al registrarlo quedó como Érika Yaretzi Aurora. Así que a veces de broma su padre le dice Aurora Érika.
 
-100. DATO GRANDE (por ser el 100); esta trama, aunque no parece especial en el Shénmìverso, se conecta con las otras, ya sea por Érika (dato 71) o por otro grupo de personajes chilenos (un par de ellos estuvieron en el mismo internado que Cecilia y tuvieron vínculos con el Shénmìverso), o porque un personaje de la trama mayor podría aparecer ante ellos.
+100. DATO GRANDE (por ser el 100); esta trama, aunque no parece especial en el Ikraavaliverso, se conecta con las otras, ya sea por Érika (dato 71) o por otro grupo de personajes chilenos (un par de ellos estuvieron en el mismo internado que Cecilia y tuvieron vínculos con el Ikraavaliverso), o porque un personaje de la trama mayor podría aparecer ante ellos.
 
 101. Nayeli tiene bastantes cicatrices porque le cuesta tratar sus heridas, además de que siempre hay nuevas; de hecho, en su ojo derecho tiene un moretón cicatrizando. Julián intenta tratar sus heridas cada que puede.
 

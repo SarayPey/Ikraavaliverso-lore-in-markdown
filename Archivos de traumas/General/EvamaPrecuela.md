@@ -1,4 +1,4 @@
-# ✨ Salvadores de Seikatsu: tras los elegidos ✨
+# ✨ Salvadores de Seykatzhul: tras los elegidos ✨
 ⚠ TW: Cultos, temas algo densos, agresión leve ⚠
 
 ***
@@ -53,7 +53,7 @@ Pasó un rato antes de que los adultos encontraran a James mirando el lugar en s
 
 Por lo ocurrido, y al no encontrar rastro de Marcus, los padres de James y Juno se terminaron por mudarse a Chile con los niños y perdiendo el contacto con la familia de Marcus, volviéndose vecinos de Willow con la esperanza de que sus hijos no volvieran a pasar esa experiencia de nuevo.
 
-<small>Por si sale la pregunta, Marcus fue llevado a Mochu, a una base en las zonas escondidas del bosque sur de Yìshù. A ***La asociación***.</small>  
+<small>Por si sale la pregunta, Marcus fue llevado a Moushei, a una base en las zonas escondidas del bosque sur de Yìshù. A ***La asociación***.</small>  
 <small>(De hecho, Marcus estuvo en la misma generación de Jacob y Cara, por eso se conectan las historias).</small>
 
 *Sin embargo, estaban por cometer su mayor error, y sus hijos pagarían el costo de este…*
@@ -542,7 +542,7 @@ Después de un rato, Juno la dejó pasar.
 
 —Mis padres les mencionaron sobre lo de Marcus. Les estuvieron hablando de que eran felices en Estados Unidos hasta que ese hecho nos "arruinó" la ciudad en la que vivíamos. De ahí les dijeron que por eso vinieron y prefirieron evitar que James salga para repetir esas cosas, les pidieron su opinión y los chicos estaban de acuerdo.
 
-—Los señores Rosales lo mencionaron… a ver, debería ser imparcial al respecto porque los dos son mis amigos, y probablemente debería inclinarme más a tu favor porque eres a la que más conozco de los dos, pero en este caso… James tiene un punto para estar molesto. Si mis padres hablaran mal de mí con personas que no son de mi confianza, me molestaría. En fin… Juno, si quieres entender a James, no debes dejar que tu orgullo te gane; déjalo a un lado y escucha lo que tiene que decir.
+—Los seNyoreis Rosales lo mencionaron… a ver, debería ser imparcial al respecto porque los dos son mis amigos, y probablemente debería inclinarme más a tu favor porque eres a la que más conozco de los dos, pero en este caso… James tiene un punto para estar molesto. Si mis padres hablaran mal de mí con personas que no son de mi confianza, me molestaría. En fin… Juno, si quieres entender a James, no debes dejar que tu orgullo te gane; déjalo a un lado y escucha lo que tiene que decir.
 
 —Pero…
 

@@ -3,7 +3,7 @@
 ## Información básica:
 
 > **Sinopsis:**
-*Cuando una serie de anomalías amenazan todo lo conocido, un grupo asigna a habitantes de Mochu y Seikatsu para contenerlas*
+*Cuando una serie de anomalías amenazan todo lo conocido, un grupo asigna a habitantes de Moushei y Seykatzhul para contenerlas*
 
 **Géneros:** Fantasía, Acción, Drama, ciencia ficción, Aventura, TRAUMAS.  
 **Duración:** Lo que yo quiera.  

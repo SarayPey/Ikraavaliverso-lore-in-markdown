@@ -1,4 +1,4 @@
-¡Hola! Aquí es donde anoto TODO sobre el Shénmìverso, por si les gusta el chisme o algo así.
+¡Hola! Aquí es donde anoto TODO sobre el Ikraavaliverso, por si les gusta el chisme o algo así.
 
 > [!NOTE]
 > # Lugares relevantes

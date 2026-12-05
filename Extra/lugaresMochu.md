@@ -9,42 +9,42 @@
 |003|🌎|Tipo de pueblo|Ter|*Terraekista*: Espacio ilegal ocupado por terrícolas en un 95%|
 |004|🔥|Estado|Des|Destruído|
 
-## Senlín
+## Seinikza
 
-- Senlín (🍀)
+- Seinikza (🍀)
 - Diskaere (✨)
 
-## Kerashitsu
+## Kerashytsu
 
-- Kerashitsu (🍀)
+- Kerashytsu (🍀)
 
-## Munho
+## Omohunia
 
-- Munho (🍀)
+- Omohunia (🍀)
 - Khalis (✨)
 - Hynalisa (✨)
 - New Sydney (🌎)
 
-## Jeonsa
+## Iyeonzha
 
-- Jeonsa (🍀)
+- Iyeonzha (🍀)
 - Barbystia (✨)
 - Qarpaquisa (✨)
 - Los Alpes de las Bermudas Orientales (🌎)
 - Shahada (🌎)
 
-## Shinrín
+## Shinreyal
 
-- Shinrín (🍀)
+- Shinreyal (🍀)
 - Alaska Oriental (🌎)
 
-## Volcanash 
+## Vulkhanaxh 
 
-- Volcanash (🍀)
+- Vulkhanaxh (🍀)
 
-## Acuarias
+## Aqorium
 
-- Acuarias (🍀)
+- Aqorium (🍀)
 
 ## Agensca
 
@@ -60,11 +60,11 @@
 - Lonea (🍀)
 - Zuskista (✨🔥)
 
-## Yíshù
+## Yiezhu
 
-- Yíshù (🍀)
+- Yiezhu (🍀)
 - Kimerua (✨)
 
-## Ñore
+## Nyorei
 
-- Ñore (🍀)
+- Nyorei (🍀)

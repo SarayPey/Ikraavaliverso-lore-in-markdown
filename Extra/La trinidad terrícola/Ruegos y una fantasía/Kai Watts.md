@@ -26,7 +26,7 @@ Unos años después, una mujer le dió la oportunidad de darles un hogar más es
 
 Kai adoptó a un gato que rescató de un árbol y lo llamó Mochilita Charquican.
 
-Cuando empezó a ir a la escuela, fue víctima de racismo y desconfianza por su origen chileno, pero hizo el esfuerzo y logró salir de la secundaria a sus 17 años. Sin embargo, una noche que estaban solos, los guardias de la asociación aparecieron y se los llevaron a Mochu para usarlos de experimentos, siendo la onceava generación de prototipos.
+Cuando empezó a ir a la escuela, fue víctima de racismo y desconfianza por su origen chileno, pero hizo el esfuerzo y logró salir de la secundaria a sus 17 años. Sin embargo, una noche que estaban solos, los guardias de la asociación aparecieron y se los llevaron a Moushei para usarlos de experimentos, siendo la onceava generación de prototipos.
 
 Pasaron un tiempo juntos, pero Kai se sentía muy preocupado por su gato, aunque trataba de mantener la calma, en las noches Shayla y Cole lo escuchaban llorar y hablar del gato.
 

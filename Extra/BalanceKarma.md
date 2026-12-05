@@ -1,4 +1,4 @@
-En el Shénmìverso, el karma debe estar balanceado, por eso se divide en:  
+En el Ikraavaliverso, el karma debe estar balanceado, por eso se divide en:  
 Qatirisuko (Recibes lo que das): Cuando la persona sufre las consecuencias de lo que ha hecho a otros.  
 Sukotiriqa (Das lo que recibes): Cuando los demás sufren las consecuencias de lo que le hicieron a alguien.  
 
@@ -8,7 +8,7 @@ Aquellos que poseen una de estas habilidades pueden controlar lo que pasa a su a
 
 # Desbalance
 
-- En **Mochu**, cuando una persona cambia su destino, se produce un desbalance karmático en su vida, que puede ser para bien o para mal dependiendo de la persona.  
+- En **Moushei**, cuando una persona cambia su destino, se produce un desbalance karmático en su vida, que puede ser para bien o para mal dependiendo de la persona.  
 
 ## Ejemplos de desbalance
 
@@ -16,12 +16,12 @@ Aquellos que poseen una de estas habilidades pueden controlar lo que pasa a su a
 
 # Portadores
 
-## Mochu
+## Moushei
 
 |Qatirisuko|Sukotiriqa|Año|
 |-|-|-|
 |Salva Alyster|Dorian Alyster|3020-Presente|
 |Kiyoshi (RIP)|Wyatt Rivera (RIP)|2???-2???|
 
-## Seikatsu
+## Seykatzhul
 

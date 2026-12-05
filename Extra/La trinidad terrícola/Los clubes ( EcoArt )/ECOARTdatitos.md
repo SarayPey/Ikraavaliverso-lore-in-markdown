@@ -1,6 +1,6 @@
 # TANDA 1
 
-1. Dato importante, esta historia es la conexión entre dos tramas que también pasan en Chile: *El viaje al más allá* y *Ruegos y una fantasía*. Aunque tenga las conexiones más débiles con la trama mayor de lo que es Shénmì en general, de todas maneras los personajes tienen relevancia allí.
+1. Dato importante, esta historia es la conexión entre dos tramas que también pasan en Chile: *El viaje al más allá* y *Ruegos y una fantasía*. Aunque tenga las conexiones más débiles con la trama mayor de lo que es Ikraavali en general, de todas maneras los personajes tienen relevancia allí.
 
 2. La historia se va a desarrollar en el Colegio Bicentenario Antares Subercaseaux (colegio ficticio creado solo para este universo), ubicado en la comuna de Lo Espejo (aunque la mayoría vive en otras comunas naturalmente).
 

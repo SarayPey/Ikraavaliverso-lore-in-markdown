@@ -141,7 +141,7 @@
 1. Natasha
 1. Leah
 1. Lord
-1. Equilibria
+1. Eqylibria
 1. Ecálista
 1. Callie
 1. Autumm

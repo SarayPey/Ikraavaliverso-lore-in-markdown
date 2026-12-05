@@ -1,9 +1,9 @@
 1. Juno puede ser inteligente, pero no sabe ubicarse, las tres veces que Willow y James la dejaron guiar la ruta resultaron en lo que vimos en la trilogía EVAMA.
 2. James es un gran guía turístico, sabe guiarse y tiene bastante conocimiento de cultura.
 3. Víctor le regaló a Lisa una navaja mariposa en su cumpleaños №22 y luego le enseñó a usarlo y a hacer gas pimienta.
-4. Después de la segunda parte de Ruegos y una fantasía, Lisa intentó contar la aventura en Mochu a sus compañeros de universidad, pero la miraron raro y tuvo que decir que era algo imaginario.
+4. Después de la segunda parte de Ruegos y una fantasía, Lisa intentó contar la aventura en Moushei a sus compañeros de universidad, pero la miraron raro y tuvo que decir que era algo imaginario.
 5. Noah y Peyton se aman, pero no lo dicen.
-6. Érika tiene un tatuaje mágico (no sabe que es mágico) en su brazo izquierdo, brilla en la oscuridad y parpadea cuando está cerca de alguien con conexión con Shénmì. **Casualmente** brilla cerca de Julián (obviamente brilla cerca del trío EVAMA y del cuarteto de Ryuf, pero que brille cerca de su compañero y amigo, 👀).
+6. Érika tiene un tatuaje mágico (no sabe que es mágico) en su brazo izquierdo, brilla en la oscuridad y parpadea cuando está cerca de alguien con conexión con Ikraavali. **Casualmente** brilla cerca de Julián (obviamente brilla cerca del trío EVAMA y del cuarteto de Ryuf, pero que brille cerca de su compañero y amigo, 👀).
 7. Cuando Érika y Lisa se conozcan, Érika (con su experiencia con Rubén) notaría que Lisa es autista.
 8. Julián notaría que Víctor es parecido al padrino de su madre y sus tíos.
 9. Salomé y Willow se llevan bien incluso siendo hermanastras (al punto de que Willow llevó a Juno y James para que la conozcan a ella, a su hermano y a los hermanastros de Salomé).

@@ -11,8 +11,8 @@
 **Cabello:** Rubio.  
 **Detalles relevantes:** Usa un cascabel en la cola, el cual también cambia cuando adquiere forma felina.  
 **Arma insignia:** Filo de lana (Dos cuchillas).  
-**Lore rápido:** Vivía en la terraekista de Alaska Oriental con sus padres hasta que lograron mudarse y vivir en Senlín, viviendo en paz hasta la muerte de sus padres, cuando le tocó aprender a vivir solo hasta conseguir un trabajo en la oficina.  
-**En el presente:** Actualmente es agente del sector 42, él único nekomimi de toda la oficina en Senlín, es bastante ágil y rápido, efectivo para misiones encubierta (porque se vuelve un gato, nadie duda de un gato gasta que sea tarde).  
+**Lore rápido:** Vivía en la terraekista de Alaska Oriental con sus padres hasta que lograron mudarse y vivir en Seinikza, viviendo en paz hasta la muerte de sus padres, cuando le tocó aprender a vivir solo hasta conseguir un trabajo en la oficina.  
+**En el presente:** Actualmente es agente del sector 42, él único nekomimi de toda la oficina en Seinikza, es bastante ágil y rápido, efectivo para misiones encubierta (porque se vuelve un gato, nadie duda de un gato gasta que sea tarde).  
 **Diez datos:**  
 	1. El cascabel en su cola tiene tres funciones, una es para ser identificado en su forma felina, otra sirve para saber su ubicación cuando es invisible y la otra es para mantenerlo relajado porque le gusta el sonido.  
 	2. Actúa bastante como un gato real, le gustan los punteros y la leche o el café con leche, además de dormir en el sofá o que le acaricien el pelo y sirve bastante como contención, pues puede ronronear. Adicional a eso, odia la comida picante (dice que le irrita la lengua), adora estar en la mochila de Serafín porque es cómoda y puede robarse sus armas para disparar como loco.  

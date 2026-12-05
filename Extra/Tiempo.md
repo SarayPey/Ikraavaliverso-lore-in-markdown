@@ -1,12 +1,12 @@
-*「 Sobre el tiempo de Mochu, Seikatsu y los AU's 」*
+*「 Sobre el tiempo de Moushei, Seykatzhul y los AU's 」*
 
 ⇢✮✮✮⋯⋯⋯✶✷✵✷✶⋯⋯⋯✮✮✮⇠
 
-En el Shénmìverso, el tiempo pasa diferente que en nuestro mundo, Seikatsu y Mochu orbitan alrededor del sol de su galaxia de forma diferente.  
+En el Ikraavaliverso, el tiempo pasa diferente que en nuestro mundo, Seykatzhul y Moushei orbitan alrededor del sol de su galaxia de forma diferente.  
 
 ⇢✮✮✮⋯⋯⋯✶✷✵✷✶⋯⋯⋯✮✮✮⇠
 
-「 Mochu 」
+「 Moushei 」
 
 - Actualmente están en el 3046, los años duran 15 meses, cada uno entre 30 y 33 días, los cuales duran 30 horas, con 15 horas de luz y 15 de oscuridad.  
 Meses:
@@ -50,7 +50,7 @@ Meses:
 
 ⇢✮✮✮⋯⋯⋯✶✷✵✷✶⋯⋯⋯✮✮✮⇠
 
-「 Seikatsu 」
+「 Seykatzhul 」
 
 - Están en el 3046, los años duran 15 meses y cada uno entre 29 y 32 días de 33 horas, con 16,5 horas de luz y 16,5 de oscuridad.  
 
@@ -74,7 +74,7 @@ Meses:
 |14|Seikatsibria|Inglés|Español|31|30|
 |15|Seikatsibria|Inglés|Español|33|31|
 
-``Extra: es más grande que la tierra y un poco más pequeño que su planeta hermano, Mochu. Además que su forma es esférica con anillos, los cuales, en vez de ser cadáveres de estrellas, son como islas que forman un "syrelat arpiliage" (archipiélago estelar), que resulta en el reino más grande de Seikatsu: Syrealage.``
+``Extra: es más grande que la tierra y un poco más pequeño que su planeta hermano, Moushei. Además que su forma es esférica con anillos, los cuales, en vez de ser cadáveres de estrellas, son como islas que forman un "syrelat arpiliage" (archipiélago estelar), que resulta en el reino más grande de Seykatzhul: Syrealage.``
 ``Entre las diferentes islas hay polvo de estrellas y rocío de agua, que causa una especie de "mar estelar.``
 
 ⇢✮✮✮⋯⋯⋯✶✷✵✷✶⋯⋯⋯✮✮✮⇠

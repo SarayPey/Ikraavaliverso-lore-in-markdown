@@ -8,11 +8,11 @@
 |DD de MES, 3045|DD de MES, 3045|1|04 - *El ave rota y las 20 estrellas (parte 2)*|-|
 |DD de MES, 3045|DD de MES, 3045|1|05 - *El ave rota y las 20 estrellas (parte 3)*|-|
 |DD de MES, 3045|DD de MES, 3045|1|06 - *El entrenamiento de la verdad*|-|
-|DD de MES, 3045|DD de MES, 3045|1|08 - *¿Shotsindescai en Senlín?*|-|
+|DD de MES, 3045|DD de MES, 3045|1|08 - *¿Shotsindescai en Seinikza?*|-|
 |DD de MES, 3045|DD de MES, 3045|1|09 - *Los guías policiales*|-|
 |DD de MES, 3045|DD de MES, 3045|1|10 - *Preparación del vengador*|-|
 |DD de MES, 3045|DD de MES, 3045|1|11 - *Tras los ojos celestes y la doctora*|-|
-|DD de MES, 3045|DD de MES, 3045|1|12 - *Acuarias: Bajo el océano y sobre la oscuridad*|-|
+|DD de MES, 3045|DD de MES, 3045|1|12 - *Aqorium: Bajo el océano y sobre la oscuridad*|-|
 |DD de MES, 3045|DD de MES, 3045|1|13 - *Cuando un gusto se vuelve veneno*|-|
 |DD de MES, 3045|DD de MES, 3045|1|14 - *Tras la sombra del fotógrafo de espíritus*|-|
 |DD de MES, 3045|DD de MES, 3045|1|15 - *Yìshù: Toques de ninjas y arte*|-|

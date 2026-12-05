@@ -2,7 +2,7 @@
 
 ## Generalizadas
 
-### Escuela Zetosku (Senlín)
+### Escuela Zetosku (Seinikza)
 
 1. Akiko Rosales (14)
 2. Daniel Clark (16)
@@ -22,7 +22,7 @@
 
 ## Especializadas
 
-### Academia de magia Keramishta (Kerashitsu)
+### Academia de magia Keramishta (Kerashytsu)
 
 1. Darren [] (17)
 2. Feredith [] (17)
@@ -43,7 +43,7 @@
 11. Kian ()
 12. Jareth ()
 
-### Escuela de criminalística (Senlín)
+### Escuela de criminalística (Seinikza)
 
 1. Wisteria Samdirhar (16)  
 2. Lynn Cateressa (15)  

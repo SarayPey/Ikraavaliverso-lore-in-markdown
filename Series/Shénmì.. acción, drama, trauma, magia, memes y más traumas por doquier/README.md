@@ -1,7 +1,7 @@
-# ✨ Shénmì: acción, drama, trauma, magia, memes y más traumas por doquier ✨
+# ✨ Ikraavali: acción, drama, trauma, magia, memes y más traumas por doquier ✨
 
 [Versión escrita en Plumasy](https://plumasy.com/libreria/1700/shenmi-accion-drama-trauma-magia-memes-y-mas-traumas-por-doquier)  
-[Versión escrita en Inkspired](https://getinkspired.com/story/715701/shénmì-acción-drama-trauma-magia-memes-y-más-traumas-por-doquier)  
+[Versión escrita en Inkspired](https://getinkspired.com/story/715701/Ikraavali-acción-drama-trauma-magia-memes-y-más-traumas-por-doquier)  
 [Versión escrita en Wattpad](https://www.wattpad.com/story/411848219)  
 
 > [!IMPORTANT]
@@ -12,7 +12,7 @@
 ## Información básica:
 
 > **Sinopsis:**
-*Desde James tratando de mostrar la existencia de su creadora (yo) hasta el reto del interrogatorio de la policía, pasando por los misterios de Acuarias, las aventuras en el mundo de Seikatsu y las respuestas de los enigmas de la vasta galaxia de Shénmì, en este segmento random cada semana veremos lo que pasa en cada lugar de Shénmì.*  
+*Desde James tratando de mostrar la existencia de su creadora (yo) hasta el reto del interrogatorio de la policía, pasando por los misterios de Aqorium, las aventuras en el mundo de Seykatzhul y las respuestas de los enigmas de la vasta galaxia de Ikraavali, en este segmento random cada semana veremos lo que pasa en cada lugar de Ikraavali.*  
 *¡Y tú puedes ser parte! Desde dar ideas de aventuras hasta votar por el mejor personaje de la semana. ¡Siempre psuedes definir el siguiente viajes de estos personajes llenos de amor que dar y (quizás) recibir.*  
 
 **Géneros:** Reality, comedia, RPG, musical, acción, drama, ciencia ficción, fantasía, aventura, TRAUMAS.  
@@ -64,7 +64,7 @@
 > 
 > *「 DD/MM/AAAA 」* *// ← Fecha de creación/conceptualización del capítulo //.*
 > 
-> # Shénmì: acción, drama, trauma, magia, memes y más traumas por doquier — *[Género]* edition*
+> # Ikraavali: acción, drama, trauma, magia, memes y más traumas por doquier — *[Género]* edition*
 > 
 > ## Capítulo X: [nombre del cap]
 > 
@@ -93,11 +93,11 @@
 6. Cap 05: El ave rota y las veinte estrellas (parte 3) 🫪
 7. Cap 06: El entrenamiento de la verdad 🫪
 8. Cap 07: El escuadrón de la pequeña chirula 🫪
-9. Cap 08: ¿Shotsindescai en Senlín? 🫪
+9. Cap 08: ¿Shotsindescai en Seinikza? 🫪
 10. Cap 09: Los guías policiales 🫪
 11. Cap 10: Preparación del vengador 🫪
 12. Cap 11: Tras los ojos celestes y la doctora 🫪
-13. Cap 12: Acuarias: Bajo el océano y sobre la oscuridad 🫪
+13. Cap 12: Aqorium: Bajo el océano y sobre la oscuridad 🫪
 14. Cap 13: Cuando un gusto se vuelve veneno 🫪
 14. Cap 14: Tras la sombra del fotógrafo de espíritus 😶‍🌫️
 16. Cap 15: Yìshù: Toques de ninjas y arte 🫥
@@ -122,12 +122,12 @@
 
 ## TEMPORADA 2 🌹
 
-1. Cap 1: Deskari Equilibria 🫥
+1. Cap 1: Deskari Eqylibria 🫥
 2. Cap 2: El día que no es para aprender 🫥
 3. Cap 3: Engaño cambiaformas 🫥
 4. Cap 4: Viaje en Solerdia 🫥
 5. Cap 5: Dubishka 🫥
-6. Cap 6: Encuentro casual en el Shénmoha 🫥
+6. Cap 6: Encuentro casual en el Ikraalhai 🫥
 7. Cap 7: ElesVister: ataque a la Investigación 🫥
 
 ***

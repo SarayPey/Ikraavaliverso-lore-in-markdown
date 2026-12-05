@@ -1,7 +1,7 @@
-# Series basadas en el Shénmìverso
+# Series basadas en el Ikraavaliverso
 
 ## En proceso
-- Shénmì: acción, drama, trauma, magia, memes y más traumas por doquier
+- Ikraavali: acción, drama, trauma, magia, memes y más traumas por doquier
 
 ## Conceptual
 
@@ -10,7 +10,7 @@
 - Agentes de la investigación mochibria
 - El regreso del admadis caído
 - Maryam Cox: 970 legacy
-- Shénmì: Gengiska
+- Ikraavali: Gengiska
 - El escuadrón Tierra
 - Los clubes: EcoArt
 - AtalyCyx: ¡Tierra y más allá!

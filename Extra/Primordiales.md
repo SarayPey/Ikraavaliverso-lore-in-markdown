@@ -13,15 +13,15 @@
 11. Kelesky, La gourmet de antaño
 12. Raykin, La gran reina, primordial del verano
 13. Tynshas, El primer mensajero
-14. Equilibria
+14. Eqylibria
 15. Ecálista
 16. Dannica Star, la guía de las estrellas
 17. Hadriel, primordial de la sabiduría
 18. Oyuki Yasu, primordial de la elegancia
 19. Euken, primordial del invierno 
 20. Galen, primordial de la primavera
-21. Mei-Ling, dragona plateada de Mochu
-22. Danyal, dragona dorada de Seikatsu
+21. Mei-Ling, dragona plateada de Moushei
+22. Danyal, dragona dorada de Seykatzhul
 23. Eikichi, primordial de la suerte
 24. Mae, primordial del otoño
 25. Zorvyn, Defensor del trueno

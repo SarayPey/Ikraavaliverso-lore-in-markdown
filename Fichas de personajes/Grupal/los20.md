@@ -47,7 +47,7 @@
 **Anish:** Alejandro Rivera.  
 **Gema de unión:** Pulsera  
 **Rol en el grupo:** Fundador, casamentero del grupo, líder y padre del grupo.  
-**Lore rápido:** En su pueblo hubo una guerra causada por los terrícolas, por lo que su padre lo mandó a Senlín con su madre para salvarlo, conoció a Darya en la escuela y por cosas de la vida encontró a Alejandro escondido y lo llevó con él.  
+**Lore rápido:** En su pueblo hubo una guerra causada por los terrícolas, por lo que su padre lo mandó a Seinikza con su madre para salvarlo, conoció a Darya en la escuela y por cosas de la vida encontró a Alejandro escondido y lo llevó con él.  
 **Cómo llegó al grupo:** Al igual que Darya, ambos pensaron en un lugar donde cuishigos y sus anishes pudieran vivir en paz.  
 **En el presente:** Es el que siempre tiene un ojo para ver las relaciones (Como la de Alec y Violeta, o la de Alexa y Joseph) e intentar que alguna de estas funcione (ahora está tratando de hacer su magia con Eliza y James, Melissa y Michael, y Jacob y Cara). Pareja de Darya y mejor amigo de Alejandro.  
 **Diez datos:**
@@ -79,7 +79,7 @@
 **Cuishiga:** Darya Collins (Akiko: Ookamimi —tiene orejas de lobo).  
 **Gema de unión:** Pulsera.  
 **Rol en el grupo:** Peluche abrazable.  
-**Lore rápido:** Es la hija del medio de una familia pobre, nació con inmortalidad, a los 3 años recibió su Serfanía de visión del futuro inmediato. A los 6 empezó a trabajar en un mercado para conseguir medicamentos para su madre enferma. A los 9 casi 10 años adquirió orejas y cola de lobo por una vacuna errónea, por tuvo que ir a Senlín a encontrarse con su cuishiga.  
+**Lore rápido:** Es la hija del medio de una familia pobre, nació con inmortalidad, a los 3 años recibió su Serfanía de visión del futuro inmediato. A los 6 empezó a trabajar en un mercado para conseguir medicamentos para su madre enferma. A los 9 casi 10 años adquirió orejas y cola de lobo por una vacuna errónea, por tuvo que ir a Seinikza a encontrarse con su cuishiga.  
 **Cómo llegó al grupo:** Al ser anish de una fundadora de los 20 (Darya), automáticamente entró al grupo cuando se fundó.  
 **En el presente:** Es la más querida y protegida del grupo. Mejor amiga de Darya y muy confiable.  
 **Diez datos:**
@@ -92,7 +92,7 @@
 	7. Si come dulces en exceso se pone más hiperactiva de lo normal. 
 	8. Al haber trabajado en su infancia, terminó saliendo de la escuela porque en ninguno de los dos lados estaba dando el 100%.  
 	9. Actualmente está estudiando y trabaja en la casa de los Morales (donde vive Gonzalo) como asistente de limpieza de medio tiempo y ayudante para Ayla 5.0.  
-	10. A veces hablar a Yíshùense (el lenguaje nativo de Yíshù, que para los terrícolas es similar al japonés).  
+	10. A veces hablar a Yiezhuense (el lenguaje nativo de Yiezhu, que para los terrícolas es similar al japonés).  
 
 **Un secreto:** Tiene el elesterlio de la naturaleza, se hace llamar Ayame porque le pareció bonito el nombre. La flor que le dió a Adam es una que inventó con ese poder, crece y se multiplica con buenas acciones, pero se marchita con malas acciones (todo debe ser del corazón).  
 
@@ -143,7 +143,7 @@
 **Cuishiga:** Melissa Torres (Laura: Nekomimi —tiene orejas y cola de gato).  
 **Gema de unión:** Reloj.  
 **Rol en el grupo:** A la que hay que proteger de su madre que la quiere llevar a casa.  
-**Lore rápido:** Conoce a Melissa desde que era una recién nacida. La madre de Laura alejó a su padre de ella, después de unos años, Amelia (su madre), solo le importaba la fama que estaba adquiriendo, por lo que hizo que Laura y sus otros dos hijos se tuvieran que enfocar en ser perfectos, causando que Laura sufriera de trastornos alimenticios, sin embargo, a sus 13 años recibió una vacuna errónea y adquirió orejas de gato, lo que causó que la mandaran a Senlín para que busque a su cuishiga.  
+**Lore rápido:** Conoce a Melissa desde que era una recién nacida. La madre de Laura alejó a su padre de ella, después de unos años, Amelia (su madre), solo le importaba la fama que estaba adquiriendo, por lo que hizo que Laura y sus otros dos hijos se tuvieran que enfocar en ser perfectos, causando que Laura sufriera de trastornos alimenticios, sin embargo, a sus 13 años recibió una vacuna errónea y adquirió orejas de gato, lo que causó que la mandaran a Seinikza para que busque a su cuishiga.  
 **Cómo llegó al grupo:** Darya la encontró en la calle, Laura pensó que era su cuishiga hasta que descubrió que ya tenía su anish (Akiko), desde entonces está en el grupo mientras buscaban a su cuishiga.  
 **En el presente:** Mejor amiga de Melissa y Alexa, Laura está más estable emocionalmente.  
 **Diez datos:**
@@ -182,7 +182,7 @@
 	1. Le encanta el origami y las manualidades.  
 	2. Sabe que James tiene cierto interés en ella, pero prefiere que él se lo diga directamente.  
 	3. Aunque es tímida e introvertida, en las historias que ha entrado es capaz de mostrar su faceta más valiente.  
-	4. Le gusta leer en la biblioteca central de Senlín con James.  
+	4. Le gusta leer en la biblioteca central de Seinikza con James.  
 	5. Es callada, pero su presencia no pasa desapercibida.  
 	6. El arma de Eliza puede cambiar de una katana a un conjunto de shurikens que regresan a ella.  
 	7. Es raro verla con el pelo en la espalda en vez del hombro.  
@@ -219,7 +219,7 @@
 	6. Joseph se porta bien con ella porque es su pareja y es Alexa.  
 	7. Cuando está impaciente, su cola de conejo se mueve rápido y sus orejas tiemblan un poco.  
 	8. No le gusta que ser interrumpida mientras hace algo (dormir, siesta, ejercicio, comer, baño, entre otros).  
-	9. No se acuerda del Jeonsanes (lenguaje nativo de Jeonsa), así que a veces le dice a Adam que le hable en Jeonsanes para aprenderlo.  
+	9. No se acuerda del Iyeonzhanes (lenguaje nativo de Iyeonzha), así que a veces le dice a Adam que le hable en Iyeonzhanes para aprenderlo.  
 	10. Todavía le cuesta medir su fuerza, pero ha logrado mantenerla controlada para no romper cosas (o huesos) en el día.  
 
 **Un secreto:** Trata de investigar por su cuenta para hacer a su primo y su tío orgullosos, aunque Adam y Erin también andan investigando por su lado.  
@@ -272,7 +272,7 @@
 **Gema de unión:** Aretes que usa como argollas en su gorra.  
 **Rol en el grupo:** Naturalista (Porque habla con los animales).  
 **Lore rápido:** Su padre es mochibria y su madre era terrícola (estadounidense), cuando nació, su madre lo alejó inmediatamente de su padre por haber nacido mochibria (la genética mochibria prima sobre la terrícola), por años su madre lo maltrató física y psicológicamente y obligó a buscar metas imposibles, lo que Daniel tomó como cariño, sin embargo, cuando tenía 13 años, su madre fue a una terapia para pensar en mejores formas de exigirle a Daniel la perfección, pero terminó teniendo redención con él hasta que murió un año después.  
-**Cómo llegó al grupo:** Diana (que le enseñó defensa personal para que pudiera protegerse de su madre) ideó el escape de Alaska Oriental hacia Senlín, ahí encontraron la cabaña y se hicieron parte de ella.  
+**Cómo llegó al grupo:** Diana (que le enseñó defensa personal para que pudiera protegerse de su madre) ideó el escape de Alaska Oriental hacia Seinikza, ahí encontraron la cabaña y se hicieron parte de ella.  
 **En el presente:** Es el blanco fácil de Joseph, pero es uno de los integrantes más complejos de entender.  
 **Diez datos:**
 	1. Tiene una enfermedad mochibria rara, la cual lo hace sobreexigirse hasta colapsar, por lo que necesita medicamentos. Tiene problemas de respiración en una costilla porque una vez le pegaron muy fuerte.  
@@ -283,7 +283,7 @@
 	6. En términos emocionales, Daniel está bastante mal (considerando lo flaco que está, tiene sentido), es bastante sensible y puede recaer en comportamientos autodestructivos.  
 	7. ODIA que lo confundan con una mujer, su madre lo golpeaba cuando hacía algo femenino y le recordaba que su apariencia no era adecuada.  
 	8. Cuando niño, uno de los castigos que tenía si se comportaba mal era dormir en el patio de la casa con el torso descubierto y en medio de la lluvia, Daniel se armó una pequeña casucha para esconderse a llorar.  
-	9. Aunque Daniel no lo sepa, tiene acento Munhonita (herencia de su padre aunque no lo conozca), de parte de su madre sabe Inglés.  
+	9. Aunque Daniel no lo sepa, tiene acento Omohunianita (herencia de su padre aunque no lo conozca), de parte de su madre sabe Inglés.  
 	10. Cuando sale, normalmente los animales de los alrededores lo siguen.  
 
 **Un secreto:** Le gusta la danza y el color rosa, no lo dice porque en Alaska Oriental aprendió que era algo de mujeres. Quiere hacer las paces con Connor.  
@@ -303,7 +303,7 @@
 **Anish:** Christian Garten.  
 **Gema de unión:** Broche.  
 **Rol en el grupo:** Fotógrafo sensible que todos aman.  
-**Lore rápido:** Tenía una vida feliz en Jeonsa, vivía con su madre, su padre y su hermano mayor Alan (que era un pintor), hasta que inculparon a su padre y Zadok le dio pena de muerte, cuando Alec tenía 12 años, vio a su hermano acabar con su propia vida saltando del edificio más alto de Jeonsa. Su madre falleció tiempo después por pena, pero una vecina de Ñore lo adoptó hasta que le dijo que fuera a Senlín a enfrentar a Zadok para hacerlo pagar por lo que causó en su familia.  
+**Lore rápido:** Tenía una vida feliz en Iyeonzha, vivía con su madre, su padre y su hermano mayor Alan (que era un pintor), hasta que inculparon a su padre y Zadok le dio pena de muerte, cuando Alec tenía 12 años, vio a su hermano acabar con su propia vida saltando del edificio más alto de Iyeonzha. Su madre falleció tiempo después por pena, pero una vecina de Nyorei lo adoptó hasta que le dijo que fuera a Seinikza a enfrentar a Zadok para hacerlo pagar por lo que causó en su familia.  
 **Cómo llegó al grupo:** En su búsqueda de respuestas, un espíritu benigno lo guió a la cabaña.  
 **En el presente:** Es el cuishigo más tranquilo de la cabaña, nunca empieza pleitos y trata de controlarlos, además de sacar las fotos del grupo.  
 **Diez datos:**
@@ -328,15 +328,15 @@
 **Altura:** 183cm.  
 **Peso:** 84,29kg.  
 **Piel:** Morena.  
-**Ojos:** Celeste, uno se hizo violeta cuando llegó a Mochu.  
+**Ojos:** Celeste, uno se hizo violeta cuando llegó a Moushei.  
 **Cabello:** Rojo ondulado, con un mechón violeta.  
 **Detalles relevantes:** una marca de rayo en la zona de su ojo violeta.  
 **Arma insignia:** Musa de la diseñadora del alfajor (Guadaña).  
 **Anish:** Emma Park.  
 **Gema de unión:** Collar.  
 **Rol en el grupo:** Diseñadora textil, sobornadora y la más divertida.  
-**Lore rápido:** Era una chica argentina-canadiense normal, hasta que, a sus 9 años, algo misterioso la llevó a un portal hacia Mochu, caminaba perdida por un  entonces conoció a la familia de Emma, la cual la acogió mientras la ayudaban a aprender el lenguaje mochibria y ella ayudaba a cuidar a una Emma bastante pequeña.  
-**Cómo llegó al grupo:** Un día estaba aburrida con Emma, estaban corriendo por Senlín hasta que Violeta chocó con la puerta, cuando Darya abrió, le dijo en español "che, ¿acá venden alfajores?". A Darya le pareció divertida así que la incluyó con Emma.  
+**Lore rápido:** Era una chica argentina-canadiense normal, hasta que, a sus 9 años, algo misterioso la llevó a un portal hacia Moushei, caminaba perdida por un  entonces conoció a la familia de Emma, la cual la acogió mientras la ayudaban a aprender el lenguaje mochibria y ella ayudaba a cuidar a una Emma bastante pequeña.  
+**Cómo llegó al grupo:** Un día estaba aburrida con Emma, estaban corriendo por Seinikza hasta que Violeta chocó con la puerta, cuando Darya abrió, le dijo en español "che, ¿acá venden alfajores?". A Darya le pareció divertida así que la incluyó con Emma.  
 **En el presente:** Es la que hace la ropa de todos, además de tener su propia tienda de diseño, pareja de Alec y mejor amiga de Diana y Emma.  
 **Diez datos:**
 	1. Se pone a incursionar en el internet terrícola para ver los cambios de su mundo, por eso conoce un par de canciones de Doja Cat, Beyonce, Lady Gaga, Britney Spears y demás. Igual escucha música más antigua y a algunos artistas argentinos.  
@@ -347,7 +347,7 @@
 	6. Su relación con Alec es bonita, además de tratarlo con mucho amor y llevarlo a todos lados, se acurrucan juntos en el sofá, sus trabajos se complementan y Violeta frecuentemente le da besos porque le gusta cuando se sonroja (le saca fotos con su celular).  
 	7. Le gusta usar ropa cómoda y bonita, confecciona ropa que sea flexible y cómoda para distintos gustos.  
 	8. Se pone a juzgar las telenovelas y los k-dramas que se encuentra en el internet terrícola, en sus propias palabras, "Les falta sentido común, pero me encantan".  
-	9. Normalmente le sugiere a Christian nuevas recetas, especialmente aquellas que combinan sabores de la Tierra con ingredientes de Mochu.  
+	9. Normalmente le sugiere a Christian nuevas recetas, especialmente aquellas que combinan sabores de la Tierra con ingredientes de Moushei.  
 	10. Investigó algo de historia mochibria para encontrar el origen del odio de los terrícolas a los mochibrias, pero todavía no entiende los motivos.  
 
 **Un secreto:** Tiene una tía chilena.  
@@ -400,7 +400,7 @@
 **Gema de unión:** Broche.  
 **Rol en el grupo:** Chef del grupo.  
 **Lore rápido:** Fue adoptado por una pareja de ancianos que lo encontraron en la puerta de su casa (su madre lo dejó ahí para salvarlo de posibles peligros), estos lo cuidaron y le ayudaron a usar su habilidad culinaria para animar a las personas, sin embargo, cuando ellos murieron, Christian fue enviado a un orfanato terrícola donde lo golpearon por ser un mochibria hasta que una noche logró escapar.  
-**Cómo llegó al grupo:** Llegó empapado y hambriento a la puerta de la cabaña en una noche de lluvia, suplicando hasta las lágrimas por un escondite de los terrícolas que lo perseguían (Estuvo corriendo desde el distrito de Lonea hasta el de Senlín, muy lejos), Alec lo recibió y lo ayudó a esconderse.  
+**Cómo llegó al grupo:** Llegó empapado y hambriento a la puerta de la cabaña en una noche de lluvia, suplicando hasta las lágrimas por un escondite de los terrícolas que lo perseguían (Estuvo corriendo desde el distrito de Lonea hasta el de Seinikza, muy lejos), Alec lo recibió y lo ayudó a esconderse.  
 **En el presente:** Es cocinero de la casa (a menos que esté estudiando, pues logró retomar sus estudios) y es el encargado de los banquetes, aunque Alec lo cuida para que no descompense.  
 **Diez datos:**
 	1. Es un nekomimi de nacimiento, su situación de pérdida lo hizo necesitar de un cuishigo, pero en una situación normal no lo hubiera requerido.  
@@ -559,7 +559,7 @@
 **Cuishigo:** Jacob Sanders (Cara: Nekomimi —tiene orejas de gato).  
 **Gema de unión:** Collar.  
 **Rol en el grupo:** Dibujante.  
-**Lore rápido:** Tenía una vida normal en Puerto Rico, hasta que La asociación la tomó cautiva y la llevó a Mochu, ahí fue cuando adquirió heterocromía, su habilidad y sus orejas y cola de gato, ahí conoció a 10-01(Jacob) y otros chicos más, entonces escaparon y ella se quedó junto a Jacob.  
+**Lore rápido:** Tenía una vida normal en Puerto Rico, hasta que La asociación la tomó cautiva y la llevó a Moushei, ahí fue cuando adquirió heterocromía, su habilidad y sus orejas y cola de gato, ahí conoció a 10-01(Jacob) y otros chicos más, entonces escaparon y ella se quedó junto a Jacob.  
 **Cómo llegó al grupo:** Se estaban escondiendo en una casa abandonada hasta que Alec, Darya, Emma y James los encontraron y los llevaron a la cabaña.  
 **En el presente:** Cara es la que mejor puede entender a Jacob (además de Melissa, Akiko, Alec y James), su habilidad la hace un gran apoyo para crear objetos en caso de ser necesario.  
 **Diez datos:**
@@ -597,7 +597,7 @@
 **Diez datos:**
 	1. Siente cosas por Cara, aunque no lo sabe.  
 	2. Le gusta volar por los cielos, porque se siente cerca de su familia.  
-	3. A diferencia de los otros "prototipos" (terrícolas llevados a Mochu por la asociación), su segunda forma es un monstruo, la odia y por eso no puede controlarla.  
+	3. A diferencia de los otros "prototipos" (terrícolas llevados a Moushei por la asociación), su segunda forma es un monstruo, la odia y por eso no puede controlarla.  
 	4. El espíritu está en su cuerpo porque Jacob estaba buscando tener más poder para vengarse de la asociación, por lo que tomó un cetro y de ahí que el espíritu lo tiene de huésped al igual que muchos otros más.  
 	5. Tras lo del capítulo 6, le pareció curiosa la existencia de Adam (el que atacó no era Jacob como tal, era una mezcla entre su segunda forma emergiendo y el espíritu malo que lo estaba cegando —sí, cuando Adam vio algo tapando los ojos de Jacob).  
 	6. Le gustan los spaguettis.  
@@ -623,7 +623,7 @@
 **Anish:** Laura Flores.  
 **Gema de unión:** Reloj.  
 **Rol en el grupo:** "Líder", protectora.  
-**Lore rápido:** Conoció a Laura cuando era una bebé. Melissa vivía feliz con sus padres y hermanos (¿Escucharon? MELISSA ERA FELIZ) hasta que envenenaron a su padre, y, unos días después, su madre murió por protegerla de una araña (De ahí sale su arachnophobia), En ese tiempo, Laura fue a Senlín a buscar a su cuishigo, cuando Melissa vió que era su cuishiga, ya no estaba, por lo que fue a buscarla.  
+**Lore rápido:** Conoció a Laura cuando era una bebé. Melissa vivía feliz con sus padres y hermanos (¿Escucharon? MELISSA ERA FELIZ) hasta que envenenaron a su padre, y, unos días después, su madre murió por protegerla de una araña (De ahí sale su arachnophobia), En ese tiempo, Laura fue a Seinikza a buscar a su cuishigo, cuando Melissa vió que era su cuishiga, ya no estaba, por lo que fue a buscarla.  
 **Cómo llegó al grupo:** Originalmente vivía en un departamento (Adam vivió ahí un tiempo antes de conseguir su casa propia) porque estaba buscando a Laura, entonces en un momento la encontró con el resto y no tuvo más opción que quedarse.  
 **En el presente:** Ayuda a los fundadores (Darya y Andrés) a mantener el control de la casa, asignar tareas y mantener la cabaña protegida.  
 **Diez datos:**

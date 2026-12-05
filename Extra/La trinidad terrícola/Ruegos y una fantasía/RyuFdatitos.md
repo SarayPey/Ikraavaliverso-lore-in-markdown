@@ -2,7 +2,7 @@
 
 1. Víctor le regaló a Lisa una navaja mariposa en su cumpleaños №22 y luego le enseñó a usarlo y a hacer gas pimienta.
 
-2. Después de la segunda parte de Ruegos y una fantasía, Lisa intentó contar la aventura en Mochu a sus compañeros de universidad, pero la miraron raro y tuvo que decir que era algo imaginario.
+2. Después de la segunda parte de Ruegos y una fantasía, Lisa intentó contar la aventura en Moushei a sus compañeros de universidad, pero la miraron raro y tuvo que decir que era algo imaginario.
 
 3. Víctor tiene una colección privada de cuchillos (tiene contactos militares, así que puede conseguir armamento en desuso).
 

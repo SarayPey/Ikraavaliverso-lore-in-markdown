@@ -1,20 +1,20 @@
 Ninguna de estas historias es superior a la otra, puesto a que los tres tienen algo importante que contarnos.
 
-## El viaje al más allá 1: Salvadores de Seikatsu
+## El viaje al más allá 1: Salvadores de Seykatzhul
 
-Juno, Willow y James encuentran en la calle unas joyas, sin saber que eran de una galaxia lejana que los llamaría para ser los salvadores del universo al ser transportados al mundo de Seikatsu, donde su primera misión sería terminar con la tiranía impuesta por Logan y Ivy.
+Juno, Willow y James encuentran en la calle unas joyas, sin saber que eran de una galaxia lejana que los llamaría para ser los salvadores del universo al ser transportados al mundo de Seykatzhul, donde su primera misión sería terminar con la tiranía impuesta por Logan y Ivy.
 
 Juno, habiendo vivido toda su vida como una niña perfecta, ve que finalmente es su oportunidad para demostrar que es más que una oveja dorada.
 
 ## El viaje al más allá 2: confusiones mochibrias
 
-Cuando nuestro trío pensaba tener un descanso de sus universidades al viajar al litoral, Wisteria aparece de nuevo con una nueva aventura; tienen que ir a Mochu para ayudar a evitar una revuelta terrícola, encontrándose con personas que comparten nombre con James y Willow.
+Cuando nuestro trío pensaba tener un descanso de sus universidades al viajar al litoral, Wisteria aparece de nuevo con una nueva aventura; tienen que ir a Moushei para ayudar a evitar una revuelta terrícola, encontrándose con personas que comparten nombre con James y Willow.
 
 Willow descubre que una de sus antepasadas era una maga mochibria que fue perseguida en la cacería de brujas en Salem.
 
 ## El viaje al más allá 3: LOSIX
 
-Cuando Willow lleva a James y Juno con ella a Santiago para que conozcan a sus hermanastros y por accidente llegan a un viejo internado a las afueras de la ciudad, pistas en la carretera de un pasado enterrado los lleva a tener que recorrer la Tierra, Mochu y Seikatsu nuevamente.
+Cuando Willow lleva a James y Juno con ella a Santiago para que conozcan a sus hermanastros y por accidente llegan a un viejo internado a las afueras de la ciudad, pistas en la carretera de un pasado enterrado los lleva a tener que recorrer la Tierra, Moushei y Seykatzhul nuevamente.
 
 James, pensando que había perdido a Marcus para siempre, termina encontrando respuestas tras los archivos de la asociación LOSIX.
 
@@ -35,7 +35,7 @@ Pasan unos días, le hacen el funeral a Fransisco y lo entierran con María, ent
 
 Saltamos a 2003, y Víctor ve una noticia donde tres jóvenes en Estados Unidos habían desaparecido de forma misteriosa, muestran las fotos de Shayla Ford, Cole Gregory y Kai, y Víctor lo reconoce inmediatamente al ver la foto y notar el rosario.
 
-El comic termina cuando vamos a Mochu, donde vemos que a los tres los tenían encerrados, y vemos a Kai aferrarse al collar mientras unos guardias de la asociación lo miran fijamente.
+El comic termina cuando vamos a Moushei, donde vemos que a los tres los tenían encerrados, y vemos a Kai aferrarse al collar mientras unos guardias de la asociación lo miran fijamente.
 
 ## Ruegos y una fantasía 2: la nueva semilla
 
@@ -53,7 +53,7 @@ De alguna forma, Wisteria logra infiltrarse entre terrícolas sin ser descubiert
 
 Una vez la encuentran, ella les revela que no es de la Tierra, pero que sabe dónde están Kai, Cole y Shayla, y se ofrece a llevarlos con él.
 
-Aparecen en Mochu, en un bosque, pero llegan a la base de la asociación LOSIX. Wisteria hace un plan para que Víctor pueda entrar y liberar a los jóvenes.
+Aparecen en Moushei, en un bosque, pero llegan a la base de la asociación LOSIX. Wisteria hace un plan para que Víctor pueda entrar y liberar a los jóvenes.
 
 Para la trama, usa su poder y rejuvenece a Víctor, Nelson y Valeria a sus edades en 1988 y mejora las habilidades de los cuatro.
 
@@ -67,7 +67,7 @@ Víctor ve que Kai no pudo hablarle porque le habían cocido la boca.
 
 Rápidamente Jeanette activa el botón de destrucción y ayuda a Víctor, Kai, Cole y Shayla a escapar. Por ahora no se sabe si Jeanette muere o no, pero , eso sí, los demás trabajadores viven.
 
-Se salvan y vuelven a la normalidad, pero Wisteria les dice que Kai, Cole y Shayla no podrán regresar a la tierra, pues allá los perseguirían y acabarían con ellos por poseer magia de Mochu.
+Se salvan y vuelven a la normalidad, pero Wisteria les dice que Kai, Cole y Shayla no podrán regresar a la tierra, pues allá los perseguirían y acabarían con ellos por poseer magia de Moushei.
 
 Revela que el origen de la asociación fue por el odio de los terrícolas a su magia.
 
@@ -75,7 +75,7 @@ De hecho, ella les agradece por haberla tratado bien a pesar de ser una mochibri
 
 Víctor y Kai se despiden, y Wisteria lleva a Víctor, Nelson, Lisa y Valeria de regreso a Santiago.
 
-Ahora se me ocurrió, pero cuando ya es noche, Víctor nota que Wisteria le dejó un dispositivo que le permitiría viajar a Mochu para poder comunicarse con Kai.
+Ahora se me ocurrió, pero cuando ya es noche, Víctor nota que Wisteria le dejó un dispositivo que le permitiría viajar a Moushei para poder comunicarse con Kai.
 
 Víctor va a terapia para tratar de vivir con sus traumas de la infancia y lo vemos usar el dispositivo por primera vez y visita a Kai, terminando el comic.
 

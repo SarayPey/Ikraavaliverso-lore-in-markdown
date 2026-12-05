@@ -20,7 +20,7 @@
   4. Si el recuerdo que ve es muy fuerte, hace un hechizo que la deja en trance hasta que alguien la haga reaccionar.  
   5. Cuando ve recuerdos a elección no le duele, pero cuando son repentinos (siempre lo son), viene un zumbido seguido de un dolor de cabeza antes del recuerdo.  
   6. A diferencia de la versión de Adam (su habilidad rama aprendida), Taylor no necesita tocar a la persona, ni siquiera necesita saber que existe, además de mostrarle recuerdos más completos.  
-  7. Su hermano mayor (Takeo Daniels) es parte de la legión de cazadores (una facción la policía del distrito de Kerashitsu), él se encarga de perseguir a las personas, aunque recientemente ha perseguido más a terrícolas invasores.  
+  7. Su hermano mayor (Takeo Daniels) es parte de la legión de cazadores (una facción la policía del distrito de Kerashytsu), él se encarga de perseguir a las personas, aunque recientemente ha perseguido más a terrícolas invasores.  
   8. En personalidad, Taylor es bastante valiente, amable y astuta, se levanta en contra de lo que considera injusto y es leal a sus códigos morales.  
   9. Ayudó en algunas de las veces que se venía el fin del mundo (o del universo, o de la Tierra), pero Adam no la conocía mucho (hasta que una vez Adam estaba complicado con los casos, Melissa le pidió ayuda a Taylor para que ayudase a Adam sin que él supiera y pues… las cosas fueron complejas).  
   10. Por su apariencia, muchos terrícolas creyeron que era un demonio, cuando no es el caso.  

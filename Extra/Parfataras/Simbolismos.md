@@ -2,8 +2,8 @@
 
 |Símbolo|Significado|
 |-|-|
-|🌻|Mochu|
-|🪐|Seikatsu|
+|🌻|Moushei|
+|🪐|Seykatzhul|
 |🍀|Fayns-Shia|
 |🌠|Stalaris|
 |🤍|Luxeria|

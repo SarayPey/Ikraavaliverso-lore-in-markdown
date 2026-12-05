@@ -42,5 +42,5 @@
 # *Ruegos y una fantasía* (Víctor, Valeria, Nelson, Lisa) × *Parfataras*
 
 - *Los clubes: EcoArt* y *El viaje al más alla* tienen parfataras (Julián, Érika, Juno, James y Willow).
-- Pero Víctor y Ryuf en general ha hecho MÁS por Shénmì que *Los clubes: EcoArt*, que no los conocen, ¿no debería al menos Víctor ser parte de los Parfataras?
+- Pero Víctor y Ryuf en general ha hecho MÁS por Ikraavali que *Los clubes: EcoArt*, que no los conocen, ¿no debería al menos Víctor ser parte de los Parfataras?
 - Mira de nuevo. 👀
